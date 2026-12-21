@@ -1,0 +1,1 @@
+Источник — [GPU History, TodorPapazov](https://github.com/TodorPapazov/GPU-History/blob/main/GPUs-the-last-26-years/data/GPU-26-Years.csv). Исходный CSV сохранён без изменений для учебного анализа. Git blob `12822f2f3281a437159fd7a139b62b0c3af3d091`.
